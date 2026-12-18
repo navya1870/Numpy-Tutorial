@@ -8,8 +8,7 @@ This repository contains my practice and learning work with **NumPy**, a Python 
 - Creating NumPy arrays
 - Array Generation Functions
 - Random Generation Functions
-- Array attributes
-- Array Methods
+- Array attributes and methods
 - Array Indexing and slicing of vectors
 - Array reshaping
 - Array indexing and slicing of matrices
